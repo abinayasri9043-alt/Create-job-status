@@ -1,0 +1,8 @@
+enum ApplicationStatus {
+    case applied
+    case interview
+    case selected
+    case rejected
+}
+var status = ApplicationStatus.applied
+print(status)
